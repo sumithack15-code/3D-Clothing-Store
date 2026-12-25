@@ -1,0 +1,6 @@
+{
+  "name": "Maison Veren — 3D Atelier & Luxury Outerwear",
+  "description": "A luxury 3D clothing storefront featuring an interactive 360-degree garment viewer, fabric dye switcher, editorial scroll animations, and shopping bag drawer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
